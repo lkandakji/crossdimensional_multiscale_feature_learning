@@ -1,10 +1,4 @@
 # XOCT: Enhancing OCT to OCTA Translation via Cross-Dimensional Multi-Scale Feature Learning
-
-[![Paper (MICCAI 2025)](https://img.shields.io/badge/Paper-MICCAI%202025-blue)](https://papers.miccai.org/miccai-2025/paper/4977_paper.pdf)
-[![arXiv](https://img.shields.io/badge/arXiv-2509.07455-b31b1b)](https://arxiv.org/abs/2509.07455)
-[![Springer](https://img.shields.io/badge/Springer-Link-orange)](https://link.springer.com/chapter/10.1007/978-3-032-04965-0_65)
-[![Hugging Face](https://img.shields.io/badge/HuggingFace-Model%20Checkpoints-yellow)](https://huggingface.co/pooyakhosravi/xoct)
-
 <p align="center">
   <img src="assets/xoct.png" width="80%">
 </p>
@@ -21,14 +15,6 @@ It introduces **layer-aware guidance** and **multi-scale contextual fusion**, en
 <p align="center">
   <img src="assets/quality_comparison.png" width="80%">
 </p>
-
-## 📘 Reference
-**Paper:**  
-Khosravi P., Han K., Wu A.T., Rezvani A., Feng Z., Xie X.  
-*XOCT: Enhancing OCT to OCTA Translation via Cross-Dimensional Supervised Multi-Scale Feature Learning.*  
-In *MICCAI 2025*, pp. 695–705. Springer.  
-[[PDF]](https://papers.miccai.org/miccai-2025/paper/4977_paper.pdf) | [[arXiv]](https://arxiv.org/abs/2509.07455) | [📄 Springer Proceedings](https://link.springer.com/chapter/10.1007/978-3-032-04965-0_65)
-
 ---
 
 ## 🧠 Repository Structure
@@ -102,23 +88,3 @@ The model is trained and evaluated on the **[OCTA-500 dataset](https://ieee-data
 
 ---
 
-## 🙏 Acknowledgments
-
-This implementation builds upon and extends prior work:
-
-* [TransPro (Li et al., 2024)](https://github.com/ustlsh/TransPro)
-* [Pix2Pix (Isola et al., CVPR 2017)](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix)
-
-If you find this work useful, please consider citing:
-
-```bibtex
-@inproceedings{khosravi2025xoct,
-  title={XOCT: Enhancing OCT to OCTA Translation via Cross-Dimensional Supervised Multi-scale Feature Learning},
-  author={Khosravi, Pooya and Han, Kun and Wu, Anthony T and Rezvani, Arghavan and Feng, Zexin and Xie, Xiaohui},
-  booktitle={International Conference on Medical Image Computing and Computer-Assisted Intervention},
-  pages={695--705},
-  year={2025},
-  organization={Springer}
-}
-
-```
