@@ -1,4 +1,4 @@
-# XOCT: Enhancing OCT to OCTA Translation via Cross-Dimensional Multi-Scale Feature Learning
+# Enhancing OCT to OCTA Translation via Cross-Dimensional Multi-Scale Feature Learning
 <p align="center">
   <img src="assets/xoct.png" width="80%">
 </p>
@@ -87,4 +87,5 @@ Pretrained XOCT model weights are available on **Hugging Face**:
 The model is trained and evaluated on the **[OCTA-500 dataset](https://ieee-dataport.org/open-access/octa-500)**, which includes paired OCT/OCTA volumes and retinal layer segmentation annotations (3 mm × 3 mm and 6 mm × 6 mm subsets).
 
 ---
+
 
